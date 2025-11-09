@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <h2> Mini User Tracker App</h2>
+  <script>
+    let userNum = Number(prompt("Enter a number between 1 and 10:"));
+    let guessNum = Math.floor(Math.random() * 10) + 1;
+    console.log(guessNum)
+    if (guessNum > userNum){
+        console.log("to low")
+    }else if(guessNum < userNum ){
+        console.log("to high")
+    }else{
+        console.log("correct ")
+    }
+   
+  </script>
+</body>
+</html>

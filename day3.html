@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <body>
+  <button onclick="addUser()">Add User</button>
+  <button onclick="showUsers()">Show Users</button>
+  <button onclick="clearUsers()">Clear</button>
+  <ul id="list"></ul>
+
+  <script>
+    let users = [];
+    function addUser() {
+      let name = prompt("Enter name:").trim().toUpperCase();
+      let email = prompt("Enter email:").trim().toLowerCase();
+      users.push({ name, email });
+      alert("User added!");
+    }
+    function showUsers() {
+      document.getElementById("list").innerHTML = users.map(u => `<li>${u.name} (${u.email})</li>`).join('');
+    }
+    function clearUsers() {
+      users = []; document.getElementById("list").innerHTML = ''; alert("All users cleared!");
+    }
+    console.log(users)
+  </script> 
+</body>
+</html>
